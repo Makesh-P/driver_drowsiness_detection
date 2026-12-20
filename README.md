@@ -6,10 +6,6 @@ An end-to-end deep learning project that detects driver fatigue from eye and mou
 
 Drowsy driving is a major cause of road accidents. This project looks for two visual warning signs: closed eyes and yawning. Two separate image classifiers are trained, one for the eyes and one for the mouth. Three approaches are compared for each task (a custom CNN, MobileNetV2 and ResNet50V2), the best model is chosen, and the two final models are combined with a simple decision rule. A simulated driving session then shows how fatigue progresses over time.
 
-## App Preview
-
-![Driver Drowsiness Detection App](img/app_preview.png)
-
 ## Features
 
 - Prepare and split the dataset into train, validation and test sets (70/15/15)
