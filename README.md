@@ -85,10 +85,6 @@ The script has two modes:
 | `python driver_drowsiness_detection.py` | Loads the saved models, then runs evaluation, decision fusion and the fatigue progression curve |
 | `python driver_drowsiness_detection.py --retrain` | Also splits the raw dataset, trains and fine-tunes all six models and saves them |
 
-Evaluate-only mode needs a `dataset_split/` folder (or `dataset_split.zip`) next to the script, because evaluation and fusion use the test split. Retraining also needs the original dataset zip. Plots are saved to an `outputs/` folder.
-
-> Only the two final models are stored in this repository. In evaluate-only mode the script skips the other models and prints "Skipping ... not found", which is expected.
-
 ## Workflow
 
 ```mermaid
@@ -111,8 +107,6 @@ flowchart LR
 | **Image size** | 224 x 224 x 3 |
 | **Split** | 70% train, 15% validation, 15% test (random split, seed 42) |
 | **Batch size** | 32 |
-
-Add the dataset name, source link and image counts here.
 
 ## Preprocessing
 
